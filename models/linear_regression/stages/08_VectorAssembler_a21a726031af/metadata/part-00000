@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1797633977562,"sparkVersion":"3.5.7","uid":"VectorAssembler_a21a726031af","paramMap":{"outputCol":"numeric_raw","inputCols":["crop_year","area","annual_rainfall","fertilizer","pesticide"]},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_a21a726031af__output"}}

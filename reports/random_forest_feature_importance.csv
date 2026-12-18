@@ -1,0 +1,107 @@
+rang,variable,importance
+1,crop_vec_Coconut,0.7994739779723994
+2,area,0.03263749772618098
+3,season_vec_Whole Year,0.02243389072256518
+4,pesticide,0.022313620126906356
+5,annual_rainfall,0.018538039697760206
+6,fertilizer,0.015918379813858127
+7,state_vec_West Bengal,0.015852865551009922
+8,crop_year,0.011911038000355567
+9,region_vec_South,0.011423400442294654
+10,state_vec_Karnataka,0.009908070501940588
+11,region_vec_East,0.007197569054449568
+12,state_vec_Andhra Pradesh,0.005417866155334249
+13,crop_vec_Sugarcane,0.005295747551534589
+14,state_vec_Tamil Nadu,0.004703926393686044
+15,state_vec_Puducherry,0.003284779867711067
+16,state_vec_Goa,0.0029573174104992237
+17,state_vec_Telangana,0.002694101848144079
+18,region_vec_West,0.002533883334179757
+19,region_vec_Northeast,0.0014270342167126372
+20,state_vec_Kerala,0.0011761013111473743
+21,state_vec_Assam,0.001034251009798278
+22,season_vec_Kharif,0.0007995324913129463
+23,season_vec_Rabi,0.0004904898674524561
+24,state_vec_Madhya Pradesh,0.00021133311842038395
+25,crop_vec_Dry chillies,0.0001591863411316982
+26,region_vec_North,9.315981717383559e-05
+27,season_vec_Summer,7.066737546311931e-05
+28,crop_vec_Arecanut,1.688462480638346e-05
+29,crop_vec_Banana,5.594183955247218e-06
+30,state_vec_Delhi,3.557018514516078e-06
+31,crop_vec_Onion,2.821588291830134e-06
+32,crop_vec_Potato,2.425262225473539e-06
+33,season_vec_Autumn,2.14784756285358e-06
+34,crop_vec_Maize,1.5461038827388264e-06
+35,crop_vec_Tapioca,1.4451226417751618e-06
+36,state_vec_Gujarat,1.0035092967084256e-06
+37,state_vec_Maharashtra,6.451245510990356e-07
+38,state_vec_Meghalaya,5.307919086952631e-07
+39,state_vec_Chhattisgarh,5.13402484537111e-07
+40,region_vec_Central,4.96093363828948e-07
+41,state_vec_Tripura,3.166923214628447e-07
+42,crop_vec_Sweet potato,2.7245933901016744e-07
+43,crop_vec_Bajra,2.5365033762609304e-07
+44,state_vec_Haryana,2.502150313181504e-07
+45,crop_vec_Jute,2.4972431640405475e-07
+46,crop_vec_Rice,2.3452994160451214e-07
+47,state_vec_Himachal Pradesh,1.3297859554527368e-07
+48,state_vec_Jammu and Kashmir,1.2192842601480814e-07
+49,state_vec_Mizoram,1.0507310783786618e-07
+50,crop_vec_Tobacco,1.0252228838258266e-07
+51,state_vec_Uttar Pradesh,9.810716941452044e-08
+52,state_vec_Arunachal Pradesh,6.436132738637862e-08
+53,crop_vec_Ginger,5.586340374344239e-08
+54,crop_vec_Mesta,5.562905780070126e-08
+55,state_vec_Nagaland,4.2978538974704485e-08
+56,state_vec_Odisha,4.137992873450981e-08
+57,crop_vec_Cashewnut,4.0275699703152876e-08
+58,state_vec_Manipur,3.7675750148638664e-08
+59,crop_vec_Black pepper,2.8958987853292604e-08
+60,season_vec_Winter,2.6667634098939397e-08
+61,state_vec_Jharkhand,2.6366987227818904e-08
+62,state_vec_Punjab,2.0162209888667577e-08
+63,crop_vec_Turmeric,1.5212043560694602e-08
+64,crop_vec_Sesamum,1.3547208887083552e-08
+65,crop_vec_Groundnut,9.694426665305752e-09
+66,crop_vec_Garlic,8.359527886539925e-09
+67,crop_vec_other oilseeds,7.895838733162094e-09
+68,crop_vec_Guar seed,6.367534656322332e-09
+69,crop_vec_Peas & beans (Pulses),3.434974382427905e-09
+70,crop_vec_Urad,3.241025008902089e-09
+71,crop_vec_Cardamom,3.1344851934335257e-09
+72,crop_vec_Wheat,2.5189730870224347e-09
+73,crop_vec_Sannhamp,2.46654918959756e-09
+74,crop_vec_Coriander,1.9969493305965717e-09
+75,crop_vec_Moong(Green Gram),1.5576202301881123e-09
+76,state_vec_Bihar,1.151488505306159e-09
+77,state_vec_Uttarakhand,8.727331995054313e-10
+78,crop_vec_Cowpea(Lobia),7.689944166712658e-10
+79,crop_vec_Rapeseed &Mustard,6.397554485536733e-10
+80,crop_vec_Jowar,3.126202146596153e-10
+81,crop_vec_Gram,1.585987099384686e-10
+82,crop_vec_Arhar/Tur,6.172608984153001e-11
+83,crop_vec_Small millets,8.05266237809121e-12
+84,crop_vec_Other  Rabi pulses,3.470544585939425e-12
+85,crop_vec_Ragi,2.095244104047909e-12
+86,crop_vec_Cotton(lint),0.0
+87,crop_vec_Sunflower,0.0
+88,crop_vec_Horse-gram,0.0
+89,crop_vec_Other Kharif pulses,0.0
+90,crop_vec_Soyabean,0.0
+91,crop_vec_Masoor,0.0
+92,crop_vec_Barley,0.0
+93,crop_vec_Castor seed,0.0
+94,crop_vec_Linseed,0.0
+95,crop_vec_Niger seed,0.0
+96,crop_vec_Safflower,0.0
+97,crop_vec_Other Cereals,0.0
+98,crop_vec_Moth,0.0
+99,crop_vec_Khesari,0.0
+100,crop_vec_Oilseeds total,0.0
+101,crop_vec_Other Summer Pulses,0.0
+102,crop_vec___unknown,0.0
+103,state_vec_Sikkim,0.0
+104,state_vec___unknown,0.0
+105,season_vec___unknown,0.0
+106,region_vec___unknown,0.0

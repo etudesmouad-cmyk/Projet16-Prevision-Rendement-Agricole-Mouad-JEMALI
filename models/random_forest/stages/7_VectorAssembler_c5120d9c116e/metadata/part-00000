@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1797634425085,"sparkVersion":"3.5.7","uid":"VectorAssembler_c5120d9c116e","paramMap":{"inputCols":["crop_vec","state_vec","season_vec","region_vec","numeric_scaled"],"handleInvalid":"keep","outputCol":"features"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_c5120d9c116e__output"}}
