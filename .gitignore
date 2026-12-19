@@ -9,3 +9,11 @@ __pycache__/
 spark-warehouse/
 derby.log
 metastore_db/
+
+# Secrets et configurations locales
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+*.pem
+*.key

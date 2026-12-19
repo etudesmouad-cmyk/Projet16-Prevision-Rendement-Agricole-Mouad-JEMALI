@@ -1532,6 +1532,27 @@ Ces paramètres sont adaptés à l'environnement WSL2 du projet et ne constituen
 
 ---
 
+## 14.6 Lancement de l’interface AgriTech Dashboard
+
+L’application repose sur Streamlit et propose sept pages : tableau de bord, analyses agricoles, climat, machine learning, prédiction, explorateur de données et présentation du projet.
+
+Vérifier que HDFS, le warehouse ORC et le modèle Random Forest sont accessibles avant le lancement.
+
+Depuis la racine du dépôt :
+
+```bash
+source .venv/bin/activate
+export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+export PATH="$JAVA_HOME/bin:$PATH"
+export HADOOP_CONF_DIR=/usr/local/hadoop/etc/hadoop
+export SPARK_LOCAL_IP=127.0.0.1
+export PYSPARK_PYTHON="$PWD/.venv/bin/python"
+python -m streamlit run streamlit_app.py --server.address 0.0.0.0 --server.port 8501
+```
+
+Ouvrir ensuite http://localhost:8501 dans le navigateur.
+
+
 # 15. Exécution du pipeline
 
 ## 15.1 Vue globale des étapes
@@ -1827,6 +1848,156 @@ Les captures permettent de compléter les explications techniques et de document
 
 ---
 
+
+## 17.4. Interface AgriTech Dashboard
+
+Cette phase présente l'interface de visualisation et d'exploitation des
+données agricoles développée avec Python et Streamlit.
+
+L'application complète la chaîne Big Data en proposant une interface
+accessible pour consulter les données, analyser les résultats et utiliser
+le modèle de prédiction sauvegardé.
+
+### 17.4.1. Analyses agricoles
+
+La page d'analyses agricoles permet d'explorer les rendements selon les
+régions, les cultures, les saisons et les années.
+
+![Dashboard des analyses agricoles](docs/screenshots/phase01/26-agricultural-analyses-dashboard.png)
+
+*Figure 26 — Interface d'analyse agricole et visualisation des indicateurs.*
+
+### 17.4.2. Analyse climatique
+
+Cette page exploite la variable de précipitations annuelles disponible
+dans le dataset. Elle permet d'étudier les variations de pluviométrie et
+leur relation statistique avec les rendements.
+
+Le dataset utilisé ne contient pas de mesures de température ni
+d'humidité. Les analyses climatiques présentées sont donc limitées aux
+précipitations.
+
+![Analyse climatique](docs/screenshots/phase01/27-climate-analysis-dashboard.png)
+
+*Figure 27.1 — Vue générale de l'analyse climatique.*
+
+![Analyse climatique : deuxième vue](<docs/screenshots/phase01/27-climate-analysis-dashboard(2).png>)
+
+*Figure 27.2 — Vue complémentaire de l'analyse climatique.*
+
+![Analyse climatique : troisième vue](<docs/screenshots/phase01/27-climate-analysis-dashboard(3).png>)
+
+*Figure 27.3 — Exploration complémentaire des données de précipitations.*
+
+![Analyse climatique : quatrième vue](<docs/screenshots/phase01/27-climate-analysis-dashboard(4).png>)
+
+*Figure 27.4 — Autre état de la page d'analyse climatique.*
+
+### 17.4.3. Machine Learning
+
+La page Machine Learning présente les résultats de comparaison entre
+la régression linéaire et le modèle Random Forest entraînés avec Spark
+MLlib.
+
+Les deux modèles sont comparés sur le même découpage des données de
+test. Le Random Forest obtient les meilleures métriques sur cette
+expérimentation.
+
+![Dashboard Machine Learning](docs/screenshots/phase01/28-machine-learning-dashboard.png)
+
+*Figure 28.1 — Tableau de bord des performances des modèles.*
+
+![Machine Learning : deuxième vue](<docs/screenshots/phase01/28-machine-learning-dashboard(2).png>)
+
+*Figure 28.2 — Vue complémentaire des résultats Machine Learning.*
+
+![Machine Learning : troisième vue](<docs/screenshots/phase01/28-machine-learning-dashboard(3).png>)
+
+*Figure 28.3 — Visualisation complémentaire des métriques.*
+
+![Machine Learning : quatrième vue](<docs/screenshots/phase01/28-machine-learning-dashboard(4).png>)
+
+*Figure 28.4 — Présentation complémentaire des résultats et des variables.*
+
+### 17.4.4. Prédiction du rendement agricole
+
+La page de prédiction met à disposition un formulaire permettant de
+renseigner les caractéristiques d'une situation agricole et d'obtenir
+une estimation à partir du pipeline Random Forest sauvegardé.
+
+Le modèle chargé est le modèle Spark MLlib entraîné lors de la phase
+de modélisation. La prédiction repose sur le pipeline de préparation
+des caractéristiques et le modèle de régression.
+
+![Formulaire de prédiction](docs/screenshots/phase01/29-yield-prediction-form.png)
+
+*Figure 29.1 — Formulaire de prédiction du rendement agricole.*
+
+![Prédiction : deuxième vue](<docs/screenshots/phase01/29-yield-prediction-form(2).png>)
+
+*Figure 29.2 — Vue complémentaire du formulaire de prédiction.*
+
+![Prédiction : troisième vue](<docs/screenshots/phase01/29-yield-prediction-form(3).png>)
+
+*Figure 29.3 — Autre état de l'interface de prédiction.*
+
+![Prédiction : quatrième vue](<docs/screenshots/phase01/29-yield-prediction-form(4).png>)
+
+*Figure 29.4 — Vue supplémentaire de la page de prédiction.*
+
+### 17.4.5. Explorateur de données
+
+L'explorateur permet de consulter les observations agricoles après
+filtrage. Il propose une vue tabulaire et une fonctionnalité
+d'exportation des données affichées.
+
+![Explorateur de données](docs/screenshots/phase01/30-data-explorer-dashboard.png)
+
+*Figure 30.1 — Vue générale de l'explorateur de données.*
+
+![Filtres de l'explorateur](docs/screenshots/phase01/30-data-explorer-filters.png)
+
+*Figure 30.2 — Filtres de recherche des observations.*
+
+![Tableau des observations](docs/screenshots/phase01/30-data-explorer-table.png)
+
+*Figure 30.3 — Consultation des observations agricoles.*
+
+![Export des données](docs/screenshots/phase01/30-data-explorer-export.png)
+
+*Figure 30.4 — Fonctionnalité d'exportation des données.*
+
+### 17.4.6. Présentation générale du projet
+
+La page À propos présente les objectifs, l'architecture Big Data,
+les technologies, les résultats expérimentaux et les limites du projet.
+
+![Présentation du projet](docs/screenshots/phase01/31-about-project-overview.png)
+
+*Figure 31.1 — Présentation générale d'AgriTech Dashboard.*
+
+![Architecture du projet](docs/screenshots/phase01/31-about-architecture.png)
+
+*Figure 31.2 — Architecture fonctionnelle de la solution.*
+
+![Technologies utilisées](docs/screenshots/phase01/31-about-technologies.png)
+
+*Figure 31.3 — Présentation des technologies utilisées.*
+
+![Résultats du projet](docs/screenshots/phase01/31-about-results.png)
+
+*Figure 31.4 — Synthèse des résultats expérimentaux.*
+
+### 17.4.7. Bilan de la documentation visuelle
+
+Les séries 26 à 31 ajoutent 21 captures consacrées à l'interface
+AgriTech Dashboard. Elles complètent les preuves des phases
+d'installation, d'ingestion, de stockage, de traitement et de
+modélisation présentées précédemment.
+
+Au total, le dossier `docs/screenshots/phase01/` contient 45 fichiers
+PNG conservés dans le dépôt du projet.
+
 # 18. Limites et perspectives
 
 ## 18.1 Limites de l'environnement
@@ -1937,3 +2108,10 @@ UAE — Faculté Polydisciplinaire de Larache
 <p align="center">
   <strong>Fin de la documentation technique</strong>
 </p>
+
+## Rapport académique
+
+Le rapport complet du projet, comprenant 31 pages et 45 figures,
+est disponible ici :
+
+[Consulter le rapport PDF](reports/Rapport_Projet16_Previsions_Rendement_Agricole.pdf).
