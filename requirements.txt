@@ -1,0 +1,14 @@
+# Projet 16 - Prévision du rendement agricole
+# Environnement : Python 3.12
+
+# Application web interactive
+streamlit==1.68.0
+
+# Manipulation et analyse des données
+pandas==2.2.3
+
+# Traitement distribué et Machine Learning
+pyspark==3.5.7
+
+# Génération du rapport PDF
+reportlab==5.1.3

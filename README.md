@@ -1491,23 +1491,34 @@ java -version
 
 ## 14.4 Création de l'environnement Python
 
+Créer et activer un environnement virtuel Python :
+
 ```bash
 python3 -m venv .venv
-
 source .venv/bin/activate
-
 python --version
-
-pip install --upgrade pip
 ```
 
-Les bibliothèques nécessaires à l'exécution des scripts PySpark doivent être installées dans cet environnement.
-
-Version utilisée dans le projet :
+Mettre à jour pip et installer toutes les dépendances déclarées dans `requirements.txt` :
 
 ```bash
-pip install pyspark==3.5.7
+python -m pip install --upgrade pip
+pip install -r requirements.txt
 ```
+
+Les principales bibliothèques sont fixées dans `requirements.txt` afin de faciliter la reproductibilité :
+
+- Streamlit 1.68.0 : interface web interactive.
+- Pandas 2.2.3 : manipulation des données.
+- PySpark 3.5.7 : traitements distribués et Machine Learning.
+- ReportLab 5.1.3 : génération de documents PDF.
+
+Vérifier la cohérence de l'environnement :
+
+```bash
+pip check
+```
+
 
 La configuration Python de Spark peut être définie ainsi :
 
